@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<!--
+   *************************************************************************
+
+-->
+<PropertyList>
+    <sim>
+        <author>ReinHardt</author>
+        <description>GANNET 0731</description>
+        <status>early-production</status>
+        <rating>
+          <FDM type="int">5</FDM>
+          <systems type="int">5</systems>
+          <cockpit type="int">5</cockpit>
+          <model type="int">5</model>
+        </rating>
+        <tags>
+          <tag>ga</tag>
+          <tag>prototype</tag>
+          <tag>fixed-gear</tag>
+          <tag>stol</tag>
+          <tag>electric</tag> <!-- well, sort of -->
+          <tag>1-engine</tag>
+          <tag>trainer</tag>
+          <tag>aerobatic</tag>
+          <tag>ultralight</tag>
+        </tags>
+        <flight-model>jsb</flight-model>
+        <aero>gannet0731</aero>
+        <startup>
+            <splash-texture>aircraft_model.png</splash-texture>
+        </startup>
+        <panel>
+            <visibility>false</visibility>
+        </panel>
+        <model>
+            <path>Models/gannet.xml</path>
+        </model>
+        <view n="0">
+            <internal archive="y">true</internal>
+            <config>
+                <x-offset-m archive="y" type="double">0</x-offset-m>
+                <y-offset-m archive="y" type="double">0</y-offset-m>
+                <z-offset-m archive="y" type="double">0</z-offset-m>
+                <pitch-offset-deg>0</pitch-offset-deg>
+            </config>
+        </view>
+        <help>
+            <title>GANNET0731</title>
+            <line>Go and explore the world with oLeg, the pilot.</line>
+            <line>Hit the 's' bar and the propeller starts to turn</line>
+            <line>slowly advance the throttle to about 1/2 way full travel</line>
+            <line>shortly after the aircraft lifts its tail, pull the elevator</line>
+            <line>and oLeg will lift of. Good luck!</line>
+        </help>
+
+    </sim>
+
+    <controls>
+        <engines>
+            <engine n="0">
+                <magnetos>3</magnetos>
+            </engine>
+        </engines>
+    </controls>
+
+
+</PropertyList>
